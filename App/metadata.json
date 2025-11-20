@@ -1,0 +1,7 @@
+{
+  "name": "Haven - Intelligent Rentals",
+  "description": "A modern house rental platform featuring AI-powered neighborhood scouting using Google Maps grounding and beautiful listing visualizations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
